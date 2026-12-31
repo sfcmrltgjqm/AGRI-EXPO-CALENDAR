@@ -1,4 +1,246 @@
 {
-  "status": "not-run",
-  "message": "자동 수집은 GitHub Actions 또는 로컬 명령 최초 실행 후 기록됩니다."
+  "at": "2026-12-31T13:55:18+09:00",
+  "status": "partial",
+  "added": 0,
+  "modified": 2,
+  "verified": 6,
+  "warnings": [],
+  "sources": [
+    {
+      "url": "https://www.greentech.nl/amsterdam",
+      "status": "verified",
+      "verified": 3,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.greentech.nl/americas",
+      "status": "verified",
+      "verified": 2,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://kfarm.co.kr/introduction/kfarm-intro-2/",
+      "status": "verified",
+      "verified": 1,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://kfarm.co.kr/introduction/kfarm-intro-2/",
+      "status": "verified",
+      "verified": 1,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.messe-essen.de/en/events-calendar/detail/ipm-essen",
+      "status": "verified",
+      "verified": 1,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.messe-berlin.de/en/events/event-calendar/fruit-logistica-2027-2027",
+      "status": "verified",
+      "verified": 1,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.coex.co.kr/event/full-schedules/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.messe-berlin.de/en/events/event-calendar",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 7,
+      "warnings": []
+    },
+    {
+      "url": "https://www.messe-essen.de/en/events-calendar",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 2,
+      "warnings": []
+    },
+    {
+      "url": "https://www.2027nonsanexpo.or.kr/kor.do",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.sjame.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://flower.or.kr/main/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.maxpo.co.kr/main.php",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.maxpo.co.kr/main.php",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://sfkorea.kr/",
+      "status": "failed",
+      "verified": 0,
+      "error": "ValueError: robots.txt 확인 실패"
+    },
+    {
+      "url": "https://www.seoulfoodnhotel.com/main/main.php",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.bofood.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.organicshow.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.startup-afpro.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.isame.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.foodweek.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.goesan.go.kr/www/selectBbsNttView.do?bbsNo=213&key=136&nttNo=141104",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://agriexpokorea.com/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.ekiemsta.com/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://cbfood.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://iffe.or.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://farmingplusjeju.com/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.jejueatsuda.com/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.riceshow.or.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://kfruit.or.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://kffair.com/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://worldfoodshow.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://busanorganic.co.kr/",
+      "status": "unverified",
+      "verified": 0,
+      "pages": 1,
+      "warnings": []
+    },
+    {
+      "url": "https://www.foodshow.kr/",
+      "status": "failed",
+      "verified": 0,
+      "error": "ValueError: 허용되지 않은 리다이렉트"
+    }
+  ]
 }

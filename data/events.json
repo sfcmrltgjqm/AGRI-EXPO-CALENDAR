@@ -240,9 +240,10 @@
       "evidence": "official",
       "sources": [
         "https://www.greentech.nl/amsterdam/faq",
-        "https://www.iamsterdam.com/en/business/calendar/events/all/greentech-amsterdam-2027"
+        "https://www.iamsterdam.com/en/business/calendar/events/all/greentech-amsterdam-2027",
+        "https://www.greentech.nl/amsterdam"
       ],
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-31",
       "notes": ""
     },
     {
@@ -274,7 +275,7 @@
         "https://kfarm.co.kr/",
         "https://kfarm.co.kr/introduction/kfarm-intro-2/"
       ],
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-31",
       "notes": "초기 제공 자료는 6월만 기재했다. 주최 측 공개 일정에서 6월 17~19일과 엑스코를 확인했다."
     },
     {
@@ -546,9 +547,10 @@
       "evidence": "official",
       "sources": [
         "https://kfarm.co.kr/",
-        "https://www.showala.com/ex/ex_detail.php?idx=5144"
+        "https://www.showala.com/ex/ex_detail.php?idx=5144",
+        "https://kfarm.co.kr/introduction/kfarm-intro-2/"
       ],
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-31",
       "notes": ""
     },
     {
@@ -1457,6 +1459,150 @@
   ],
   "changes": [
     {
+      "id": "a1b7ad1e4b744ffc4d9e1c01",
+      "at": "2026-12-31T13:55:18+09:00",
+      "action": "수정",
+      "before": {
+        "id": "kfarm-suwon",
+        "name": "수원 케이팜",
+        "englishName": "K-FARM Suwon",
+        "country": "대한민국",
+        "region": "경기 · 수원",
+        "start": "2027-11-11",
+        "end": "2027-11-13",
+        "announcedMonth": "",
+        "venue": "수원메쎄",
+        "category": "smart",
+        "tags": [
+          "귀농귀촌",
+          "수경재배",
+          "농기계·드론",
+          "스마트축산"
+        ],
+        "host": "",
+        "organizer": "메쎄이상",
+        "cycle": "복수 지역 개최",
+        "website": "https://kfarm.co.kr/",
+        "registration": "공식 사이트에서 무료입장 예약 안내",
+        "status": "confirmed",
+        "priority": "high",
+        "evidence": "official",
+        "sources": [
+          "https://kfarm.co.kr/",
+          "https://www.showala.com/ex/ex_detail.php?idx=5144"
+        ],
+        "checkedAt": "2026-12-14",
+        "notes": ""
+      },
+      "after": {
+        "id": "kfarm-suwon",
+        "name": "수원 케이팜",
+        "englishName": "K-FARM Suwon",
+        "country": "대한민국",
+        "region": "경기 · 수원",
+        "start": "2027-11-11",
+        "end": "2027-11-13",
+        "announcedMonth": "",
+        "venue": "수원메쎄",
+        "category": "smart",
+        "tags": [
+          "귀농귀촌",
+          "수경재배",
+          "농기계·드론",
+          "스마트축산"
+        ],
+        "host": "",
+        "organizer": "메쎄이상",
+        "cycle": "복수 지역 개최",
+        "website": "https://kfarm.co.kr/",
+        "registration": "공식 사이트에서 무료입장 예약 안내",
+        "status": "confirmed",
+        "priority": "high",
+        "evidence": "official",
+        "sources": [
+          "https://kfarm.co.kr/",
+          "https://www.showala.com/ex/ex_detail.php?idx=5144",
+          "https://kfarm.co.kr/introduction/kfarm-intro-2/"
+        ],
+        "checkedAt": "2026-12-31",
+        "notes": ""
+      },
+      "description": "공식 출처 자동 검증: sources"
+    },
+    {
+      "id": "9c8422ce1f8a6a42cc2191c1",
+      "at": "2026-12-31T13:55:18+09:00",
+      "action": "수정",
+      "before": {
+        "id": "greentech",
+        "name": "그린테크 암스테르담",
+        "englishName": "GreenTech Amsterdam",
+        "country": "네덜란드",
+        "region": "암스테르담",
+        "start": "2027-06-15",
+        "end": "2027-06-17",
+        "announcedMonth": "",
+        "venue": "RAI Amsterdam",
+        "category": "horticulture",
+        "tags": [
+          "시설원예",
+          "온실",
+          "수경재배",
+          "양액재배",
+          "재배 자동화"
+        ],
+        "host": "RAI Amsterdam",
+        "organizer": "",
+        "cycle": "매년",
+        "website": "https://www.greentech.nl/amsterdam",
+        "registration": "2027년 3월 티켓 등록 개시 예정",
+        "status": "confirmed",
+        "priority": "high",
+        "evidence": "official",
+        "sources": [
+          "https://www.greentech.nl/amsterdam/faq",
+          "https://www.iamsterdam.com/en/business/calendar/events/all/greentech-amsterdam-2027"
+        ],
+        "checkedAt": "2026-12-14",
+        "notes": ""
+      },
+      "after": {
+        "id": "greentech",
+        "name": "그린테크 암스테르담",
+        "englishName": "GreenTech Amsterdam",
+        "country": "네덜란드",
+        "region": "암스테르담",
+        "start": "2027-06-15",
+        "end": "2027-06-17",
+        "announcedMonth": "",
+        "venue": "RAI Amsterdam",
+        "category": "horticulture",
+        "tags": [
+          "시설원예",
+          "온실",
+          "수경재배",
+          "양액재배",
+          "재배 자동화"
+        ],
+        "host": "RAI Amsterdam",
+        "organizer": "",
+        "cycle": "매년",
+        "website": "https://www.greentech.nl/amsterdam",
+        "registration": "2027년 3월 티켓 등록 개시 예정",
+        "status": "confirmed",
+        "priority": "high",
+        "evidence": "official",
+        "sources": [
+          "https://www.greentech.nl/amsterdam/faq",
+          "https://www.iamsterdam.com/en/business/calendar/events/all/greentech-amsterdam-2027",
+          "https://www.greentech.nl/amsterdam"
+        ],
+        "checkedAt": "2026-12-31",
+        "notes": ""
+      },
+      "description": "공식 출처 자동 검증: sources"
+    },
+    {
       "id": "f42b653d92fd9c71e20fbd11",
       "at": "2026-12-31T13:26:04+09:00",
       "action": "추가",
@@ -1810,5 +1956,15 @@
       },
       "description": "초기 공개 자료 확인 후 등록."
     }
-  ]
+  ],
+  "automation": {
+    "lastRunAt": "2026-12-31T13:55:18+09:00",
+    "lastSuccessfulAt": "2026-12-31T13:55:18+09:00",
+    "status": "partial",
+    "added": 0,
+    "modified": 2,
+    "verified": 6,
+    "sourceCount": 34,
+    "unverifiedSourceCount": 28
+  }
 }
