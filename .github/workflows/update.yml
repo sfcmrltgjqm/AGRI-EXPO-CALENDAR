@@ -1,0 +1,57 @@
+name: AGRI EXPO 자동 업데이트 및 배포
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 0 * * *' # 09:15 KST
+  workflow_dispatch:
+concurrency:
+  group: agri-expo-main
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 데이터 검증 테스트
+        run: python -m unittest discover -s tests -v
+      - name: 공식 출처 확인 및 데이터 갱신
+        if: github.event_name != 'push'
+        run: python scripts/update_events.py
+      - name: HTML 데이터 생성
+        run: python scripts/build.py
+      - name: 변경 데이터 및 실행 이력 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.json data/events.js data/latest-run.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified AGRI EXPO data [skip ci]"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages 배포
+        id: deployment
+        uses: actions/deploy-pages@v4

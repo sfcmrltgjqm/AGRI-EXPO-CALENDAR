@@ -1,0 +1,488 @@
+{
+  "year": 2027,
+  "sources": [
+    {
+      "url": "https://www.greentech.nl/amsterdam",
+      "domains": [
+        "greentech.nl"
+      ],
+      "id": "greentech",
+      "name": "GreenTech Amsterdam",
+      "displayName": "그린테크 암스테르담",
+      "englishName": "GreenTech Amsterdam",
+      "country": "네덜란드",
+      "region": "암스테르담",
+      "venue": "RAI Amsterdam",
+      "category": "horticulture",
+      "pattern": "(?P<sd>\\d{1,2})\\s*[-–—]\\s*\\d{1,2}\\s*[-–—]\\s*(?P<ed>\\d{1,2})\\s+(?P<m>January|February|March|April|May|June|July|August|September|October|November|December)\\s+(?P<y>2027)"
+    },
+    {
+      "url": "https://www.greentech.nl/americas",
+      "domains": [
+        "greentech.nl"
+      ],
+      "id": "greentech-americas",
+      "name": "GreenTech Americas",
+      "displayName": "그린테크 아메리카스",
+      "englishName": "GreenTech Americas",
+      "country": "멕시코",
+      "region": "케레타로",
+      "venue": "Querétaro Centro de Congresos",
+      "category": "horticulture",
+      "pattern": "(?P<sd>\\d{1,2})\\s*[-–—]\\s*\\d{1,2}\\s*[-–—]\\s*(?P<ed>\\d{1,2})\\s+(?P<m>January|February|March|April|May|June|July|August|September|October|November|December)\\s+(?P<y>2027)"
+    },
+    {
+      "url": "https://kfarm.co.kr/introduction/kfarm-intro-2/",
+      "domains": [
+        "kfarm.co.kr"
+      ],
+      "id": "kfarm-daegu",
+      "name": "대구 케이팜",
+      "country": "대한민국",
+      "region": "대구",
+      "venue": "대구 엑스코(EXCO)",
+      "pattern": "대구 케이팜\\s*:\\s*(?P<y>2027)\\.\\s*(?P<m>\\d{1,2})\\.\\s*(?P<sd>\\d{1,2})\\s*\\([^)]*\\)\\s*[-–—]\\s*(?P<ed>\\d{1,2})\\s*\\([^)]*\\)"
+    },
+    {
+      "url": "https://kfarm.co.kr/introduction/kfarm-intro-2/",
+      "domains": [
+        "kfarm.co.kr"
+      ],
+      "id": "kfarm-suwon",
+      "name": "수원 케이팜",
+      "country": "대한민국",
+      "region": "경기 · 수원",
+      "venue": "수원메쎄",
+      "pattern": "수원 케이팜\\s*:\\s*(?P<y>2027)\\.\\s*(?P<m>\\d{1,2})\\.\\s*(?P<sd>\\d{1,2})\\s*\\([^)]*\\)\\s*[-–—]\\s*(?P<ed>\\d{1,2})\\s*\\([^)]*\\)"
+    },
+    {
+      "url": "https://www.messe-essen.de/en/events-calendar/detail/ipm-essen",
+      "domains": [
+        "messe-essen.de"
+      ],
+      "id": "ipm-essen",
+      "name": "IPM ESSEN",
+      "displayName": "IPM 에센 국제원예박람회",
+      "englishName": "IPM ESSEN",
+      "country": "독일",
+      "region": "에센",
+      "venue": "Messe Essen",
+      "category": "horticulture",
+      "pattern": "Start date:\\s*(?P<sd>\\d{1,2})\\.(?P<sm>\\d{1,2})\\.(?P<sy>2027)\\s*End date:\\s*(?P<ed>\\d{1,2})\\.(?P<em>\\d{1,2})\\.(?P<ey>2027)"
+    },
+    {
+      "url": "https://www.messe-berlin.de/en/events/event-calendar/fruit-logistica-2027-2027",
+      "domains": [
+        "messe-berlin.de"
+      ],
+      "id": "fruit-logistica",
+      "name": "FRUIT LOGISTICA",
+      "displayName": "프루트 로지스티카",
+      "englishName": "FRUIT LOGISTICA",
+      "country": "독일",
+      "region": "베를린",
+      "venue": "Messe Berlin",
+      "category": "food",
+      "pattern": "(?P<sd>\\d{2})\\.\\s*[-–—]\\s*(?P<m>\\d{2})/(?P<ed>\\d{2})/(?P<y>2027)"
+    },
+    {
+      "url": "https://www.coex.co.kr/event/full-schedules/",
+      "domains": [
+        "coex.co.kr"
+      ],
+      "country": "대한민국",
+      "discover": true,
+      "linkPattern": "/event/",
+      "limit": 10
+    },
+    {
+      "url": "https://www.messe-berlin.de/en/events/event-calendar",
+      "domains": [
+        "messe-berlin.de"
+      ],
+      "country": "독일",
+      "discover": true,
+      "linkPattern": "/event-calendar/",
+      "limit": 10
+    },
+    {
+      "url": "https://www.messe-essen.de/en/events-calendar",
+      "domains": [
+        "messe-essen.de"
+      ],
+      "country": "독일",
+      "discover": true,
+      "linkPattern": "/events-calendar/detail/",
+      "limit": 10
+    },
+    {
+      "url": "https://www.2027nonsanexpo.or.kr/kor.do",
+      "domains": [
+        "2027nonsanexpo.or.kr"
+      ],
+      "id": "nonsan-strawberry",
+      "name": "논산세계딸기산업엑스포",
+      "aliases": [
+        "World Strawberry Industry Expo",
+        "논산세계딸기산업엑스포"
+      ],
+      "country": "대한민국",
+      "region": "충남 · 논산",
+      "category": "horticulture"
+    },
+    {
+      "url": "https://www.sjame.co.kr/",
+      "domains": [
+        "sjame.co.kr"
+      ],
+      "id": "sjame",
+      "name": "상주농업기계박람회",
+      "aliases": [
+        "SJAME",
+        "상주농업기계박람회"
+      ],
+      "country": "대한민국",
+      "region": "경북 · 상주",
+      "category": "machinery"
+    },
+    {
+      "url": "https://flower.or.kr/main/",
+      "domains": [
+        "flower.or.kr"
+      ],
+      "id": "goyang-flower",
+      "name": "고양국제꽃박람회",
+      "aliases": [
+        "International Horticulture Goyang Korea",
+        "고양국제꽃박람회"
+      ],
+      "country": "대한민국",
+      "region": "경기 · 고양",
+      "category": "horticulture"
+    },
+    {
+      "url": "https://www.maxpo.co.kr/main.php",
+      "domains": [
+        "maxpo.co.kr"
+      ],
+      "id": "maxpo",
+      "name": "대한민국막걸리엑스포",
+      "aliases": [
+        "MAXPO",
+        "대한민국막걸리엑스포"
+      ],
+      "country": "대한민국",
+      "region": "서울",
+      "category": "food"
+    },
+    {
+      "url": "https://www.maxpo.co.kr/main.php",
+      "domains": [
+        "maxpo.co.kr"
+      ],
+      "id": "ksool",
+      "name": "K-술 엑스포",
+      "aliases": [
+        "K-SOOL Expo",
+        "K-술 엑스포"
+      ],
+      "country": "대한민국",
+      "region": "서울",
+      "category": "food"
+    },
+    {
+      "url": "https://sfkorea.kr/",
+      "domains": [
+        "sfkorea.kr"
+      ],
+      "id": "sfkorea",
+      "name": "스마트팜 코리아",
+      "aliases": [
+        "Smart Farm Korea",
+        "스마트팜 코리아"
+      ],
+      "country": "대한민국",
+      "region": "경남 · 창원",
+      "category": "smart"
+    },
+    {
+      "url": "https://www.seoulfoodnhotel.com/main/main.php",
+      "domains": [
+        "seoulfoodnhotel.com"
+      ],
+      "id": "seoul-food",
+      "name": "서울국제식품산업대전",
+      "aliases": [
+        "SEOUL FOOD & HOTEL",
+        "서울국제식품산업대전"
+      ],
+      "country": "대한민국",
+      "region": "경기 · 고양",
+      "category": "food"
+    },
+    {
+      "url": "https://www.bofood.kr/",
+      "domains": [
+        "bofood.kr"
+      ],
+      "id": "bofood",
+      "name": "부산국제식품대전",
+      "aliases": [
+        "Busan International Food Expo",
+        "부산국제식품대전"
+      ],
+      "country": "대한민국",
+      "region": "부산",
+      "category": "food"
+    },
+    {
+      "url": "https://www.organicshow.co.kr/",
+      "domains": [
+        "organicshow.co.kr"
+      ],
+      "id": "organic-busan",
+      "name": "대한민국 친환경유기농 박람회",
+      "aliases": [
+        "Korea Organic Show",
+        "대한민국 친환경유기농 박람회"
+      ],
+      "country": "대한민국",
+      "region": "부산",
+      "category": "organic"
+    },
+    {
+      "url": "https://www.startup-afpro.kr/",
+      "domains": [
+        "startup-afpro.kr"
+      ],
+      "id": "afpro",
+      "name": "농식품 테크 스타트업 창업 박람회",
+      "aliases": [
+        "AFPRO",
+        "농식품 테크 스타트업 창업 박람회"
+      ],
+      "country": "대한민국",
+      "region": "서울",
+      "category": "smart"
+    },
+    {
+      "url": "https://www.isame.co.kr/",
+      "domains": [
+        "isame.co.kr"
+      ],
+      "id": "isame",
+      "name": "익산농업기계박람회",
+      "aliases": [
+        "ISAME",
+        "익산농업기계박람회"
+      ],
+      "country": "대한민국",
+      "region": "전북 · 익산",
+      "category": "machinery"
+    },
+    {
+      "url": "https://www.foodweek.co.kr/",
+      "domains": [
+        "foodweek.co.kr"
+      ],
+      "id": "foodweek",
+      "name": "푸드위크 코리아",
+      "aliases": [
+        "Food Week Korea",
+        "푸드위크 코리아"
+      ],
+      "country": "대한민국",
+      "region": "서울",
+      "category": "food"
+    },
+    {
+      "url": "https://www.goesan.go.kr/www/selectBbsNttView.do?bbsNo=213&key=136&nttNo=141104",
+      "domains": [
+        "goesan.go.kr"
+      ],
+      "id": "goesan-red",
+      "name": "괴산빨간맛페스티벌",
+      "aliases": [
+        "괴산빨간맛페스티벌"
+      ],
+      "country": "대한민국",
+      "region": "충북 · 괴산",
+      "category": "festival"
+    },
+    {
+      "url": "https://agriexpokorea.com/",
+      "domains": [
+        "agriexpokorea.com"
+      ],
+      "id": "agri-expo-korea",
+      "name": "대한민국 농업박람회",
+      "aliases": [
+        "Agri Expo Korea",
+        "대한민국 농업박람회"
+      ],
+      "country": "대한민국",
+      "region": "서울",
+      "category": "general"
+    },
+    {
+      "url": "https://www.ekiemsta.com/",
+      "domains": [
+        "ekiemsta.com"
+      ],
+      "id": "kiemsta",
+      "name": "대한민국국제농기계자재박람회",
+      "aliases": [
+        "KIEMSTA",
+        "대한민국국제농기계자재박람회"
+      ],
+      "country": "대한민국",
+      "region": "대구",
+      "category": "machinery"
+    },
+    {
+      "url": "https://cbfood.kr/",
+      "domains": [
+        "cbfood.kr"
+      ],
+      "id": "chungbuk-food",
+      "name": "충청북도 농식품산업박람회",
+      "aliases": [
+        "충청북도 농식품산업박람회"
+      ],
+      "country": "대한민국",
+      "region": "충북 · 청주",
+      "category": "food"
+    },
+    {
+      "url": "https://iffe.or.kr/",
+      "domains": [
+        "iffe.or.kr"
+      ],
+      "id": "jeonju-fermented",
+      "name": "전주국제발효식품엑스포",
+      "aliases": [
+        "IFFE",
+        "전주국제발효식품엑스포"
+      ],
+      "country": "대한민국",
+      "region": "전북 · 전주",
+      "category": "food"
+    },
+    {
+      "url": "https://farmingplusjeju.com/",
+      "domains": [
+        "farmingplusjeju.com"
+      ],
+      "id": "foofa-jeju",
+      "name": "농촌융복합산업 제주국제박람회",
+      "aliases": [
+        "농촌융복합산업 제주국제박람회"
+      ],
+      "country": "대한민국",
+      "region": "제주",
+      "category": "food"
+    },
+    {
+      "url": "https://www.jejueatsuda.com/",
+      "domains": [
+        "jejueatsuda.com"
+      ],
+      "id": "jeju-eats",
+      "name": "제주 잇수다",
+      "aliases": [
+        "제주 잇수다"
+      ],
+      "country": "대한민국",
+      "region": "제주",
+      "category": "food"
+    },
+    {
+      "url": "https://www.riceshow.or.kr/",
+      "domains": [
+        "riceshow.or.kr"
+      ],
+      "id": "rice-show",
+      "name": "쌀가공식품산업대전",
+      "aliases": [
+        "RICE SHOW",
+        "쌀가공식품산업대전"
+      ],
+      "country": "대한민국",
+      "region": "경기 · 고양",
+      "category": "food"
+    },
+    {
+      "url": "https://kfruit.or.kr/",
+      "domains": [
+        "kfruit.or.kr"
+      ],
+      "id": "fruit-industry",
+      "name": "대한민국 과일산업대전",
+      "aliases": [
+        "대한민국 과일산업대전"
+      ],
+      "country": "대한민국",
+      "region": "",
+      "category": "food"
+    },
+    {
+      "url": "https://kffair.com/",
+      "domains": [
+        "kffair.com"
+      ],
+      "id": "korea-food-festival",
+      "name": "코리아푸드페스티벌",
+      "aliases": [
+        "Korea Food Festival",
+        "코리아푸드페스티벌"
+      ],
+      "country": "대한민국",
+      "region": "경기 · 수원",
+      "category": "food"
+    },
+    {
+      "url": "https://worldfoodshow.co.kr/",
+      "domains": [
+        "worldfoodshow.co.kr"
+      ],
+      "id": "world-food-suwon",
+      "name": "월드식품·주류박람회 수원",
+      "aliases": [
+        "World Food & Liquor Expo",
+        "월드식품·주류박람회 수원"
+      ],
+      "country": "대한민국",
+      "region": "경기 · 수원",
+      "category": "food"
+    },
+    {
+      "url": "https://busanorganic.co.kr/",
+      "domains": [
+        "busanorganic.co.kr"
+      ],
+      "id": "busan-organic-rural",
+      "name": "부산 유기농·친환경·귀농귀촌 박람회",
+      "aliases": [
+        "부산 유기농·친환경·귀농귀촌 박람회"
+      ],
+      "country": "대한민국",
+      "region": "부산",
+      "category": "organic"
+    },
+    {
+      "url": "https://www.foodshow.kr/",
+      "domains": [
+        "foodshow.kr"
+      ],
+      "id": "gwangju-food",
+      "name": "광주식품대전",
+      "aliases": [
+        "Gwangju Food Show",
+        "광주식품대전"
+      ],
+      "country": "대한민국",
+      "region": "광주",
+      "category": "food"
+    }
+  ]
+}

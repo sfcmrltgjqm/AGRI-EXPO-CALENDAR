@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="국내외 농업박람회 및 스마트팜 기술 행사 캘린더">
+<title>AGRI EXPO · 농업박람회 캘린더</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="data/events.js" defer></script><script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner"><a class="brand" href="#dashboard" aria-label="AGRI EXPO 홈"><span class="mark" aria-hidden="true">✳</span><span>AGRI<span class="brand-light"> EXPO</span><small>농업박람회 캘린더</small></span></a>
+  <nav aria-label="메뉴"><button data-view="dashboard" class="active">연간 일정</button><button data-view="month">월간 일정</button><button data-view="list">박람회 목록</button><button data-view="history">변경 이력</button></nav></div>
+</header>
+<main>
+  <section class="hero"><div><div class="eyebrow">GLOBAL AGRICULTURE · 2027</div><h1>2027 농업박람회 캘린더</h1><p>스마트팜, 시설원예부터 농산물 유통까지 국내외 박람회 일정을 확인하세요.</p></div>
+    <div class="status-box"><span class="status-label">자동 업데이트</span><strong id="automation-state">첫 실행 대기</strong><span id="updated">데이터 확인 중</span><span id="last-run"></span></div>
+  </section>
+  <section id="stats" class="stats" aria-label="박람회 현황"></section>
+  <section id="filters" class="filters" aria-label="검색 및 필터">
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="박람회명, 국가, 지역, 기술 분야 검색" aria-label="박람회 검색"></label>
+    <label><span>지역</span><select id="scope"><option value="">전체</option><option value="local">국내</option><option value="global">해외</option></select></label>
+    <label><span>산업 분야</span><select id="category"><option value="">전체 분야</option></select></label>
+    <label><span>일정 상태</span><select id="status"><option value="">전체 상태</option></select></label>
+    <button id="reset" class="outline">초기화</button>
+    <details id="export-menu"><summary class="outline">내보내기 ▾</summary><div class="exports"><button id="csv">CSV (Excel에서 열기)</button><button id="ics">ICS 캘린더</button><button id="backup">전체 JSON 백업</button><button id="print">인쇄 / PDF</button></div></details>
+  </section>
+  <div id="content" aria-live="polite"></div>
+  <footer><span>AGRI EXPO · 2027</span><span>공식 출처 확인 · 일정 미발표 행사는 추적 대상으로 표시</span><span>한국 시간 기준</span></footer>
+</main>
+<dialog id="detail"><div id="detail-inner"></div></dialog>
+<noscript>이 캘린더를 보려면 브라우저에서 JavaScript를 허용해주세요.</noscript>
+</body></html>
