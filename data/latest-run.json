@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T10:09:12+09:00",
+  "at": "2027-01-02T09:59:50+09:00",
   "status": "partial",
   "added": 0,
   "modified": 0,
@@ -133,10 +133,9 @@
     },
     {
       "url": "https://www.startup-afpro.kr/",
-      "status": "unverified",
+      "status": "failed",
       "verified": 0,
-      "pages": 1,
-      "warnings": []
+      "error": "ValueError: robots.txt 확인 실패"
     },
     {
       "url": "https://www.isame.co.kr/",
